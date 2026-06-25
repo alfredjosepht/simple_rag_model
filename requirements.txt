@@ -1,8 +1,8 @@
-langchain
-langchain-community
-langchain-google-genai
-langchain-chroma
-chromadb
-google-genai
-pypdf
-python-dotenv
+langchain==1.3.6
+langchain-community==0.4.2
+langchain-google-genai==4.2.5
+langchain-chroma==1.1.0
+chromadb==1.5.9
+google-genai==2.8.0
+pypdf==6.13.1
+python-dotenv==1.2.2
